@@ -2,10 +2,9 @@
 ----
 
 #'''client_tests.py ''' 
-<code>  ... from twisted.internet.endpoints import UNIXClientEndpoint, TCP4ClientEndpoint 
-
+<syntaxhighlight lang="py">  ... from twisted.internet.endpoints import UNIXClientEndpoint, TCP4ClientEndpoint 
 ImportError: cannot import name 'UNIXClientEndpoint'
-</code>
+</syntaxhighlight>
 #test_authentication.py ... OK
 #test_client_against_internal_bus.py  ...  
 #test_client_against_native_bus ... OK
