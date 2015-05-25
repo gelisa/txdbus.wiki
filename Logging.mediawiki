@@ -1,0 +1,9 @@
+[[Home|Back to home page]]
+----
+
+From wolfhechel email:
+As for the logging, two approaches came to mind:
+# Initialize logging alongside the event loop abstraction and pass the log object to all involved classes.
+#. Setup a global logging object in txdbus.log and upon initalization setup the appropriate logging facility (default to stdlib logging).
+
+I would prefer alternative number 1 since IMHO global objects with common names (such as logger, log, logging) tend to collide with a lot of other packages and increase chances of circular import dependencies.
