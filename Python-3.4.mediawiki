@@ -11,7 +11,7 @@
          import UNIXClientEndpoint, TCP4ClientEndpoint 
 ImportError: cannot import name 'UNIXClientEndpoint'
 </source>
-*'''test_marshal''' 
+*'''test_marshal''' +Many
 <source lang="py"> test_marshal.py:91: DeprecationWarning: Please use assertEqual instead.
 ERROR: test_bytearray (__main__.SigFromPyTests)
 Traceback (most recent call last):
@@ -19,7 +19,7 @@ Traceback (most recent call last):
        in test_bytearray
     self.t(bytearray('\xAA\xAA'), 'ay')
 TypeError: string argument without an encoding
-</source> +Many
+</source> 
 *test_message ... OK
 *test_objects ... OK
 *test_validators ... OK
