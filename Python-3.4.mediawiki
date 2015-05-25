@@ -1,15 +1,20 @@
 [[Home|Back Home]]
 ----
 
-*'''client_tests.py ''' 
-<source lang="py">  ----> 8  from twisted.internet.endpoints \
+*'''client_tests.py ''' Import error from endpoints.py
+
+*'''test_authentication.py'''
+<source lang="py"> 
+ImportError: cannot import name 'UNIXClientEndpoint'
+</source>
+#test_client_against_internal_bus.py  ...  
+#test_client_against_native_bus ... OK
+#'''test_endpoints'''
+<source lang="py">  /data/soft/asyncio-dbus/txdbus/txdbus/endpoints.py in <module>()
+----> 8  from twisted.internet.endpoints \
          import UNIXClientEndpoint, TCP4ClientEndpoint 
 ImportError: cannot import name 'UNIXClientEndpoint'
 </source>
-#test_authentication.py ... OK
-#test_client_against_internal_bus.py  ...  
-#test_client_against_native_bus ... OK
-#test_endpoints ... OK
 #test_marshal ... OK
 #test_message ... OK
 #test_objects ... OK
