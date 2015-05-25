@@ -1,8 +1,9 @@
 [[Home|Back Home]]
 ----
 
-#'''client_tests.py ''' <code>  ... from twisted.internet.endpoints import UNIXClientEndpoint, TCP4ClientEndpoint
-  ImportError: cannot import name 'UNIXClientEndpoint'
+#'''client_tests.py ''' 
+<code>  ... from twisted.internet.endpoints import UNIXClientEndpoint, TCP4ClientEndpoint
+ImportError: cannot import name 'UNIXClientEndpoint'
 </code>
 #test_authentication.py ... OK
 #test_client_against_internal_bus.py  ...  
