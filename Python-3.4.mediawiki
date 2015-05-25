@@ -11,7 +11,7 @@
          import UNIXClientEndpoint, TCP4ClientEndpoint 
 ImportError: cannot import name 'UNIXClientEndpoint'
 </source>
-*'''test_marshal''' (not all shown)
+*'''test_marshal''' test_byte_bytearray, lines 48,229,269:
 <source lang="py"> test_marshal.py:91: DeprecationWarning: Please use assertEqual instead.
 ERROR: test_bytearray (__main__.SigFromPyTests)
 Errors in 3 lines:
