@@ -1,0 +1,14 @@
+
+== 1 Administrative ==
+#[[Plan]]
+
+== 2 Testing original ==
+[[Python 2.7]]
+[[Python 3.4]]
+
+== 3 Logging == 
+
+== Abstraction of event loop ==
+[[Core]]
+[[Asyncio]]
+[[Twisted]]
