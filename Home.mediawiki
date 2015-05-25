@@ -7,6 +7,6 @@
 *[[Python 3.4]]
 
 == 3 Logging == 
-
+*[[Logging]]
 == 4 Abstraction of event loop ==
 *
