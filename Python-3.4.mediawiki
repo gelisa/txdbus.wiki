@@ -2,11 +2,7 @@
 ----
 
 *'''client_tests.py ''' Import error from endpoints.py
-
-*'''test_authentication.py'''
-<source lang="py"> 
-ImportError: cannot import name 'UNIXClientEndpoint'
-</source>
+*'''test_authentication.py''' Import error from endpoints.py
 #test_client_against_internal_bus.py  ...  
 #test_client_against_native_bus ... OK
 #'''test_endpoints'''
