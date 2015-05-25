@@ -6,7 +6,6 @@
 *[[Python 2.7]]
 *[[Python 3.4]]
 
-=== 3 Logging ===
+=== 3 Rewrite ===
 *[[Logging]]
-=== 4 Abstraction of event loop ===
-*
+*[[Abstraction of event loop]]
