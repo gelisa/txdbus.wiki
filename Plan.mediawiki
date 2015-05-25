@@ -1,3 +1,6 @@
 [[Home|Back to home page]]
 ----
 
+===05.25-05.31===
+* three tests fails on Python 3.4, these seems to be related to string -> bytes differences in the socket implementation which needs to be taken care of first.
+**Six is already a requirement so I would probably use that in order to normalise the output from the protocols.
