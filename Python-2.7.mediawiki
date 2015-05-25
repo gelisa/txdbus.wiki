@@ -3,5 +3,11 @@
 
 #client_tests.py   ... OK
 #test_authentication.py ... OK
-#'''test_client_against_internal_bus.py  ...  Internal bus tests are currently broken... skipping''
+#'''test_client_against_internal_bus.py  ...  Internal bus tests are currently broken... skipping'''
+#test_client_against_native_bus ... OK
+#test_endpoints ... OK
+#test_marshal ... OK
+#test_message ... OK
+#test_objects ... OK
+#test_validators ... OK
 
