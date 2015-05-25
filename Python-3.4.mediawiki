@@ -24,8 +24,6 @@ TypeError: string argument without an encoding
  File "txdbus/txdbus/test/test_marshal.py", line 269, in test_bytearray
     self.check('v', bytearray('\xAA\xAA'), pack('B2siBB', 2, 'ay', 2, 170, 170))
 TypeError: string argument without an encoding
-
-
 </source> 
 *test_message ... OK
 *test_objects ... OK
