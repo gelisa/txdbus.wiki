@@ -15,10 +15,11 @@ ImportError: cannot import name 'UNIXClientEndpoint'
 <source lang="py"> test_marshal.py:91: DeprecationWarning: Please use assertEqual instead.
 ERROR: test_bytearray (__main__.SigFromPyTests)
 Traceback (most recent call last):
-  File "/data/soft/asyncio-dbus/txdbus/txdbus/test/test_marshal.py", line 48, in test_bytearray
+  File "/data/soft/asyncio-dbus/txdbus/txdbus/test/test_marshal.py", line 48,\
+       in test_bytearray
     self.t(bytearray('\xAA\xAA'), 'ay')
 TypeError: string argument without an encoding
-</source>
+</source> +Many
 *test_message ... OK
 *test_objects ... OK
 *test_validators ... OK
