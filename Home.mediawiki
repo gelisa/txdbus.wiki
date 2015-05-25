@@ -9,6 +9,4 @@
 == 3 Logging == 
 
 == Abstraction of event loop ==
-*[[Core]]
-*[[Asyncio]]
-*[[Twisted]]
+*
