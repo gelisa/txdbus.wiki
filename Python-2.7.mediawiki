@@ -3,6 +3,5 @@
 
 #client_tests.py   ... OK
 #test_authentication.py ... OK
-#'''test_client_against_internal_bus.py'''
-'''Internal bus tests are currently broken... skipping''
+#'''test_client_against_internal_bus.py  ...  Internal bus tests are currently broken... skipping''
 
