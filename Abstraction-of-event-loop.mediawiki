@@ -1,0 +1,7 @@
+That leaves us with twisted specific code only in:
+* protocol.py
+* client.py
+* object.py
+* endpoints.py
+
+And also the tests needs a bit of abstraction as well, preferably by testing the D-Bus protocol implementation by itself.
