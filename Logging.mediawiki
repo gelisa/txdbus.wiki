@@ -13,5 +13,6 @@ Actually I just remembered twisted can interact with the stdlib logging library 
 So I would change it to using `logging` and in the twisted interface implementation use that.
 
 ## Implementation plan
+
 # Use stdlib logging library.
 # In the twisted interface implementation use `twisted.python.log.PythonLoggingObserver`
