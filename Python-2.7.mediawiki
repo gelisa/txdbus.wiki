@@ -1,8 +1,8 @@
 [[Home|Back Home]]
 ----
-
+tested vi tox:
 #client_tests.py   ... OK
-#test_authentication.py ... OK
+#'''test_authentication.py ... some funny error. i'll look later'''
 #'''test_client_against_internal_bus.py  ...  Internal bus tests are currently broken... skipping'''
 #test_client_against_native_bus ... OK
 #test_endpoints ... OK
