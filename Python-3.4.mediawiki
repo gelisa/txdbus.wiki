@@ -1,6 +1,7 @@
 [[Home|Back Home]]
 ----
-tested vi tox
+Original code: <br>
+tested via tox
 *client_tests.py ... OK
 *test_authentication.py ... OK
 *test_client_against_internal_bus.py ... OK
