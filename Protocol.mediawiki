@@ -8,7 +8,7 @@
 * ./authentication.py:579:        self.protocol.sendAuthMessage( msg )
 *./client.py:11:from twisted.internet.protocol import Factory
 * ./client.py:14:import txdbus.protocol
-./client.py:39:class DBusClientConnection (txdbus.protocol.BasicDBusProtocol):
+* ./client.py:39:class DBusClientConnection (txdbus.protocol.BasicDBusProtocol):
 
 
 
