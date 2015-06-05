@@ -1,8 +1,5 @@
 [[Home|Back Home]]<br>
 [[Abstraction of event loop|Back to abstraction]]
-----
-===Twisted===
-#twisted.internet.protocol: class Protocol(BaseProtocol)
-
-===Asyncio===
-# asyncio.protocols: class Protocol(BaseProtocol)
+===Dependencies on txdbus.protocol in the rest of the repo ===
+./authentication.py:16:from txdbus.protocol import IDBusAuthenticator
+./authentication.py:32:    def beginAuthentication(self, protocol):
